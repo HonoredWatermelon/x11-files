@@ -1,12 +1,16 @@
 # Leader key
 set $mod Mod4
 
+# Border colors
+client.focused #cdd6f4 #cdd6f4 #cdd6f4 #cdd6f4
+client.unfocused #7f849c #7f849c #7f849c #7f849c
+
 # Borders
-default_border none
-default_floating_border none
+default_border pixel 2
+default_floating_border pixel 3
 
 # Gaps
-gaps inner 6
+gaps inner 4
 gaps outer 0
 
 # Font
