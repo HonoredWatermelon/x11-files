@@ -1,0 +1,7 @@
+# Cursor
+Xcursor.theme: Adwaita
+Xcursor.size: 48
+
+# Nsxiv
+Nsxiv.window.background: #1e1e2e
+Nsxiv.window.foreground: #cdd6f4
