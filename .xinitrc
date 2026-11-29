@@ -1,3 +1,7 @@
+# Cursor
+export XCURSOR_THEME=Adwaita
+export XCURSOR_SIZE=48
+
 # Wallpaper & compositor
 xwallpaper --zoom ~/.config/wallpapers/wallpaper.jpg &
 picom --config ~/.config/picom/picom.conf &

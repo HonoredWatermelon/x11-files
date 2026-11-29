@@ -22,10 +22,10 @@ window {
     width: 30%;
     location: center;
     anchor: center;
-    border: 3px;
+    border: 2px;
     border-color: @fg;
     background-color: @bg;
-    padding: 7px;
+    padding: 4px;
 }
 
 mainbox {
